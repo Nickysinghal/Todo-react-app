@@ -1,16 +1,14 @@
-# React + Vite
+# TODO App using react
+- Developed a single-page Todo application using **React.js** with functional components and Hooks (`useState`, `useEffect`)
+- Implemented full **CRUD functionality** (create, read, update, delete) to manage tasks with detailed inputs
+- Designed dynamic form handling with real-time UI updates, displaying tasks instantly upon submission
+- Integrated **React Router DOM** for seamless navigation, including a dedicated edit/update page
+- Utilized `useNavigate` for smooth redirection after updating tasks
+- Applied **Context API** for centralized state management and efficient data sharing across components
+- Enabled task status tracking (completed/incomplete) with interactive UI controls
+- Built reusable and modular components to improve scalability and maintainability
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Other
+- Styled UI using **Tailwind CSS**
+- Deployed app - **Vercel**
+- Live Demo : https://todo-react-app-iota-two.vercel.app/
